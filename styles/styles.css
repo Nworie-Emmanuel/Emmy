@@ -1,0 +1,95 @@
+/* #pat{
+    position: absolute;
+    width: 500px;
+    height: 300px;
+    background-color: lightgray;
+}
+
+#bethel{
+    position: relative;
+    top: 8px;
+    bottom: 50%;
+    background-color: blue;
+    width: 500px;
+    height: 200px;
+} */
+/* 
+#navbar{
+   list-style: none;
+   padding: 0px;
+   margin: 20px;
+}
+.navbar a{
+   padding: 10px;
+   align-items: center;
+   
+}
+.navbar li{
+   align-items: center;
+   float: left;
+   list-style: none;
+   text-align: center;
+}
+nav{
+   justify-content:space-around ;
+   align-items:center;
+   display: flex;
+}
+#tree{
+   align-items: flex-end;
+}
+#bethel{
+   background-color: red;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   text-transform: uppercase;
+} */
+body{
+  background-color:#f3e5d8;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+.container{
+  background-color:white ;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 600px;
+}
+
+.idey{
+  background-color: lightpink ;
+}
+.men{
+  color: purple;
+}
+.kc{
+  color: brown;
+}
+.me{
+  color:brown;
+}
+.it{
+  color: brown;
+
+}
+.red{
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.red > .value{
+  color: brown;
+  font-weight:bolder ;
+}
+.the{
+width: 600px;
+border-radius: 30px;
+height: 300px;
+}
+.all{
+  text-align: center;
+  height: 25px;
+}
+

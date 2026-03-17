@@ -1,0 +1,152 @@
+/* div{
+    border: 1px solid black;
+    background-color: red;
+    height: 160px;
+    width: 90px;
+    padding-right: 75px;
+    padding-left: 50px;
+    padding-top: 25px;
+    padding-bottom: 100px;
+    margin-left: 75px;
+    margin-top: 50px;
+}
+#text{
+    padding-left: 50px;
+    padding-right: 75px;
+    padding-top: 25px;
+    padding-bottom: 100px;
+     margin-left: 75px; 
+    margin-top: 50px;
+/* } */
+/* 
+  p{
+    border-style: double dotted dashed solid;
+    height: 150px;
+    width: 160px;
+    padding-bottom: 50px;
+    padding-top: 25px;
+    border-width: 5px;
+    border-color: blue red yellow black;
+    border-radius:25px;
+    /* box-sizing: ; */
+  
+/*   
+#pat{
+  position: absolute;
+  background-color: blue;
+  width: 300px;
+  height: 100px;
+}
+  
+  #box{
+    position: relative;
+    width: 300px;
+    height: 80px;
+    left: 40%;
+    background-color: aqua; */
+/*   
+    
+  #container{
+    display: flex;
+    height: 400px;
+    background-color: red;
+    align-content: wrap start;
+    
+  }
+  #container div {
+    padding: 20px;
+    font-size: 30px;
+    background-color: #fef0fe;
+    margin: 10px;
+  } */
+
+  /* .container{
+    display: flex;
+  }
+  .box{
+    flex: 1;
+    padding: 20px;
+    margin: 5px;
+    color: white;
+    background: steelblue;
+  }
+
+  
+  @media (max-width :768px) {
+   .container {
+      background-color: lightskyblue;
+      flex-direction: column;
+      background-color: blue;
+    }
+  } */
+   /* body{
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    background-color: aquamarine;
+   }
+   #container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+   }
+   #div-1{
+    padding:10px 20px ;
+    background-color: brown;
+    color: aliceblue;
+    grid-row-start:1 ;
+   }
+   #div-2{
+  padding: 10px 20px;
+  background-color: blue;
+  color: aliceblue;
+  grid-row-start:2 ;
+   }
+   #div-3{
+    padding: 10px 20px;
+    background-color: chartreuse;
+    color: antiquewhite;
+    grid-row-start: 3;
+   } */
+    
+   #me{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    gap: 10px;
+    justify-content: center;
+   }
+   #item1{
+    background-color: brown;
+    padding: 30px 20px;
+   }
+   #item2{
+    background-color: aqua;
+    padding: 20px 30px;
+   }
+   #item3{
+    background-color: red;
+    padding: 20px 30px;
+   }
+   #item4{
+    background-color: blue;
+    padding: 30px 20px;
+   }
+   #item5{
+    background-color: yellow;
+    padding: 20px 30px;
+   }
+   #item6{
+    background-color: blanchedalmond;
+    padding: 30px 20px;
+   }
+   #item7{
+    background-color: bisque;
+    padding: 30px 20px;
+   }
+   #item8{
+    background-color: aqua;
+    padding: 30px 20px;
+   }
+
+
+
